@@ -1,0 +1,37 @@
+# Локальные окружения и кэши Python
+/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Данные, результаты запусков и локальный отчёт
+/datasets/
+/results/
+/runs/
+/REPORT.md
+*.log
+
+# Публикуем базовую YOLO26s и компоненты итоговой V3
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+!/yolo26s.pt
+!/models/azs_v3/azs_v3_vehicle_1920/weights/best.pt
+!/models/azs_v3/azs_v3_vehicle_yolo26s_1920_hard_example_mining/weights/best.pt
+!/models/azs_v3/azs_v3_no_zaki_yolo26m_1920/weights/best.pt
+!/models/azs_v3/azs_no_zaki_m_roi_crops/weights/best.pt
+
+# Локальные настройки, секреты и временные файлы
+/.vscode/
+/.idea/
+.env
+.env.*
+Thumbs.db
+.DS_Store
+*.tmp
